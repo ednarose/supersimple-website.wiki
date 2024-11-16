@@ -1,4 +1,4 @@
-![](https://media.istockphoto.com/id/1361394182/photo/funny-british-shorthair-cat-portrait-looking-shocked-or-surprised.jpg?s=1024x1024&w=is&k=20&c=-keJ_V9tZtTsxwcuJqrS9Zx0EJNglQU1ezZrYYIBYrQ=&p=1)<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <title>Page Title</title>
@@ -128,7 +128,7 @@ body {
   <div class="side">
     <h2>About Me</h2>
     <h5>Photo of me:
-<img src="orangecat.jpg" alt="alternatetext"></h5>
+<img src="istockphoto-1361393736-612x612.jpg" alt="alternatetext"></h5>
     <div class="orangecat.jpg" style="height:200px;">Image</div>
     <p>Some text about me in culpa qui officia deserunt mollit anim..</p>
     <h3>More Text</h3>
