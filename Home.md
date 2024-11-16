@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+![](https://media.istockphoto.com/id/1361394182/photo/funny-british-shorthair-cat-portrait-looking-shocked-or-surprised.jpg?s=1024x1024&w=is&k=20&c=-keJ_V9tZtTsxwcuJqrS9Zx0EJNglQU1ezZrYYIBYrQ=&p=1)<!DOCTYPE html>
 <html lang="en">
 <head>
 <title>Page Title</title>
